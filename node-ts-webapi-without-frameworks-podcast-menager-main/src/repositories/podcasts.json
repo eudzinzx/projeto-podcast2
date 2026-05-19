@@ -1,0 +1,62 @@
+[
+  {
+    "podcastName": "inteligencia ltda",
+    "episode": "NEYMAR JR - Inteligência Ltda #812",
+    "videoId": "aB12Cd34Ef5",
+    "categories": ["esporte", "futebol", "celebridades"]
+  },
+  {
+    "podcastName": "flow",
+    "episode": "ALANZOKA - Flow #501",
+    "videoId": "xY98Lm22Qwe",
+    "categories": ["games", "streamer", "humor"]
+  },
+  {
+    "podcastName": "venus",
+    "episode": "BIANCA ANDRADE - Venus #210",
+    "videoId": "pL45Mn78Rt1",
+    "categories": ["empreendedorismo", "beleza", "influencer"]
+  },
+  {
+    "podcastName": "podpah",
+    "episode": "EMICIDA - Podpah #455",
+    "videoId": "uT77Gh90Kl2",
+    "categories": ["música", "rap", "cultura"]
+  },
+  {
+    "podcastName": "flow",
+    "episode": "GABRIEL MEDINA - Flow #620",
+    "videoId": "qW11Er44Ty6",
+    "categories": ["esporte", "surf", "saúde"]
+  },
+  {
+    "podcastName": "inteligencia ltda",
+    "episode": "SERGIO SACANI - Ciência Sem Fim #120",
+    "videoId": "zX55Cv88Bn9",
+    "categories": ["ciência", "astronomia", "tecnologia"]
+  },
+  {
+    "podcastName": "poddelas",
+    "episode": "TATA ESTANIECKI - PodDelas #332",
+    "videoId": "mN66Bg21Hu3",
+    "categories": ["humor", "entretenimento", "internet"]
+  },
+  {
+    "podcastName": "flow",
+    "episode": "MANO BROWN - Flow #712",
+    "videoId": "hJ33Kk90Lp7",
+    "categories": ["música", "rap", "cultura"]
+  },
+  {
+    "podcastName": "venus",
+    "episode": "PAULO MUZY - Venus #402",
+    "videoId": "cD87Fg54Qa8",
+    "categories": ["saúde", "bodybuilder", "fitness"]
+  },
+  {
+    "podcastName": "podpah",
+    "episode": "CASEMIRO - Podpah #510",
+    "videoId": "vB29Nm74Yu0",
+    "categories": ["futebol", "streamer", "humor"]
+  }
+]
